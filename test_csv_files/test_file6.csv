@@ -1,0 +1,4 @@
+customer,invoice,amount,note
+ABC Ltd,00125,1000,"Payment, received"
+XYZ Ltd,00126,2000,"Pending"
+ABC Ltd,00125,1000,"Payment, received"

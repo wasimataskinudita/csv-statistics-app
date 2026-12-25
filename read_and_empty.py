@@ -18,6 +18,5 @@ def read_file(file):
 def empty_file_check(df):
     df = df.copy()
     if df.empty:
-        ValueError("The uploaded file contains no data.")
-    else:
-        return df
+        return ValueError("The uploaded file contains no data.")
+    return df

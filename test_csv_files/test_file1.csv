@@ -1,6 +1,6 @@
-order_id,product,qty,unit_price
-101,Laptop,1,300
-102,Mobile,3,100
-103,Charger,10,10
-104,Keyboard,3,80
-101,Laptop,1,300
+customer,invoice,amount
+ABC Ltd,INV001,1500
+XYZ Ltd,INV002,2000
+ABC Ltd,INV001,1500
+DEF Ltd,INV003,500
+XYZ Ltd,INV002,2000

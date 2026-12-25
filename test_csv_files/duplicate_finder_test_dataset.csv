@@ -1,0 +1,17 @@
+invoice_id,customer,date,amount,status
+INV-1001,Ava Smith,2026-12-01,125.0,Paid
+INV-1002,Noah Lee,2026-12-02,240.5,Paid
+INV-1003,Mia Chen,2026-12-02,89.99,Pending
+INV-1004,Liam Patel,2026-12-03,310.0,Paid
+INV-1005,Sophia Brown,2026-12-03,175.25,Overdue
+INV-1002,Noah Lee,2026-12-02,240.5,Paid
+INV-1006,Ethan Wilson,2026-12-04,420.0,Paid
+INV-1007,Isla Garcia,2026-12-04,95.0,Pending
+INV-1008,Lucas Martin,2026-12-05,560.75,Paid
+INV-1009,Amelia Davis,2026-12-05,132.0,Paid
+INV-1003,Mia Chen,2026-12-02,89.99,Pending
+INV-1010,James Taylor,2026-12-06,275.0,Overdue
+INV-1011,Zoe Anderson,2026-12-06,640.0,Paid
+INV-1012,Oliver Thomas,2026-12-07,58.5,Pending
+INV-1005,Sophia Brown,2026-12-03,175.25,Overdue
+INV-1013,Ella Robinson,2026-12-08,199.0,Paid
